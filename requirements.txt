@@ -1,0 +1,13 @@
+transformers
+torch
+tensorflow
+opencv-python
+flask
+streamlit
+numpy
+pandas
+scikit-learn
+matplotlib
+requests
+beautifulsoup4
+newspaper3k

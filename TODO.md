@@ -1,0 +1,1 @@
+- [x] Add beautiful theme to streamlit_app.py with custom CSS and page config.
